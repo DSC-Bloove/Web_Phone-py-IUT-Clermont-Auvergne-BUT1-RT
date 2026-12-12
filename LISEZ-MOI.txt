@@ -1,0 +1,12 @@
+R107 · Le téléphone en marche
+
+1. Mettez telephone.py et mes_fonctions.py dans le MÊME dossier.
+2. Ouvrez le dossier dans VS Code. Ouvrez mes_fonctions.py (vous écrirez vos fonctions ici).
+3. Ouvrez telephone.py et cliquez sur le bouton ▶ : une page s'ouvre dans le navigateur.
+   Si rien ne s'ouvre : tapez http://127.0.0.1:8765 dans le navigateur.
+4. Complétez les fonctions, enregistrez (Ctrl+S) : le téléphone se met à jour tout seul.
+
+Le mot « pass » : il veut dire « ne rien faire pour l'instant ». Supprimez cette ligne et écrivez
+votre code à la place. Tant qu'il reste un pass, la fonction ne renvoie rien.
+
+Si le navigateur pose problème : python3 telephone.py --texte (dans le terminal de VS Code)
